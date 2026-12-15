@@ -7,6 +7,10 @@
         Segoe UI, Roboto, sans-serif; */
 }
 
+:root {
+    color-scheme: dark;
+}
+
 html,
 body,
 #root {
@@ -15,10 +19,153 @@ body,
 
 body {
     font-family: var(--font-sans);
-    background-color: #f8fafc;
-    color: #0f172a;
+    background-color: #0b0911;
+    color: #f5f3ff;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+input,
+textarea,
+select {
+    font-family: 'Lato', var(--font-sans);
+    color: #f5f3ff !important;
+    background-color: #171322 !important;
+    border-color: #423650;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: #a59bb5 !important;
+    opacity: 1;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    background-color: #1d1630 !important;
+    border-color: #8b5cf6 !important;
+}
+
+option {
+    color: #f5f3ff;
+    background-color: #171322;
+}
+
+[class~="bg-white"] {
+    background-color: #171322 !important;
+}
+
+[class~="bg-white/60"] {
+    background-color: rgb(23 19 34 / 60%) !important;
+}
+
+[class~="bg-slate-50"] {
+    background-color: #100d18 !important;
+}
+
+[class~="bg-slate-100"],
+[class~="bg-slate-200"] {
+    background-color: #211b2b !important;
+}
+
+[class~="bg-violet-50"],
+[class~="bg-violet-100"] {
+    background-color: #251a38 !important;
+}
+
+[class~="bg-blue-50"],
+[class~="bg-blue-100"],
+[class~="bg-indigo-50"] {
+    background-color: #172033 !important;
+}
+
+[class~="bg-emerald-50"],
+[class~="bg-emerald-100"],
+[class~="bg-green-50"] {
+    background-color: #12271f !important;
+}
+
+[class~="bg-amber-50"],
+[class~="bg-amber-100"],
+[class~="bg-yellow-50"] {
+    background-color: #302512 !important;
+}
+
+[class~="bg-rose-50"],
+[class~="bg-rose-100"],
+[class~="bg-red-50"],
+[class~="bg-pink-50"] {
+    background-color: #301820 !important;
+}
+
+[class~="text-violet-700"],
+[class~="text-emerald-700"],
+[class~="text-green-700"],
+[class~="text-blue-700"],
+[class~="text-amber-700"],
+[class~="text-rose-700"],
+[class~="text-red-700"],
+[class~="text-emerald-900"],
+[class~="text-blue-900"],
+[class~="text-rose-900"] {
+    color: #e9d5ff !important;
+}
+
+[class~="text-slate-900"],
+[class~="text-slate-800"],
+[class~="text-slate-700"] {
+    color: #f5f3ff !important;
+}
+
+[class~="text-slate-600"] {
+    color: #d1cadc !important;
+}
+
+[class~="text-slate-500"],
+[class~="text-slate-400"] {
+    color: #a59bb5 !important;
+}
+
+[class~="border-slate-100"],
+[class~="border-slate-200"],
+[class~="border-slate-300"] {
+    border-color: #30283b !important;
+}
+
+[class~="hover:bg-slate-50"]:hover,
+[class~="hover:bg-slate-100"]:hover {
+    background-color: #251d31 !important;
+}
+
+[class~="hover:bg-slate-50/40"]:hover {
+    background-color: rgb(37 29 49 / 40%) !important;
+}
+
+[class~="hover:bg-rose-50"]:hover {
+    background-color: #301820 !important;
+}
+
+[class~="hover:border-slate-200"]:hover,
+[class~="hover:border-slate-300"]:hover {
+    border-color: #594274 !important;
+}
+
+.recharts-default-tooltip {
+    background-color: #171322 !important;
+    border-color: #30283b !important;
+}
+
+[class~="from-violet-100"][class~="via-violet-50"] {
+    background-image: linear-gradient(to bottom right, #100d18, #1a1230, #0b0911) !important;
+}
+
+[class~="from-violet-100"][class~="via-violet-50/90"] {
+    background-image: linear-gradient(to bottom, rgb(26 18 48 / 90%), rgb(16 13 24 / 60%), transparent) !important;
+}
+
+[class~="from-violet-50"][class~="via-white"] {
+    background-image: linear-gradient(to bottom right, #1a1230, #100d18, #172033) !important;
 }
 
 @keyframes scrollUp {
