@@ -1,3 +1,4 @@
+// Applies backend schemas
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -16,7 +17,7 @@ DROP TABLE IF EXISTS categories CASCADE;
 DROP TABLE IF EXISTS users CASCADE;
 `;
 
-const runMigrations = async () => {
+const runMigration = async () => {
     const shouldReset = process.argv.includes('--reset');
     const schemaPath = path.join(__dirname, '..', 'sql', 'schema.sql');
 
@@ -41,4 +42,6 @@ const runMigrations = async () => {
         await pool.end();
     }
 
-}
+};
+
+runMigration();

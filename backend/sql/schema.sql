@@ -30,7 +30,7 @@ CREATE TABLE transactions (
     notes TEXT,
     transaction_date DATE NOT NULL,
     created_at TIMESTAMPTZ DEFAULT NOW()
-)
+);
 
 CREATE INDEX idx_txn_user_date ON transactions (user_id, transaction_date DESC);
 CREATE INDEX idx_txn_category ON transactions (category_id);
